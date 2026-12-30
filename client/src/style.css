@@ -764,6 +764,7 @@ td{background:var(--panel-2)}
   margin:0;
   padding:10px 14px 10px 38px !important;
 }
+.lb-search::-webkit-search-cancel-button,.lb-search::-webkit-search-decoration{-webkit-appearance:none;appearance:none;display:none}
 .db-sfx-btn svg,.icon-btn svg{display:block}
 
 /* ---------- Viewport-fit Game Layout, Compact Side Panel & Captured Pieces ---------- */
